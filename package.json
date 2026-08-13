@@ -128,5 +128,10 @@
   "dependencies": {
     "dotenv": "8.2.0",
     "patch-package": "6.2.2"
+  },
+  "version": "1.17.9-lineaje-01",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/dotansimha-graphql-code-generator"
   }
 }
